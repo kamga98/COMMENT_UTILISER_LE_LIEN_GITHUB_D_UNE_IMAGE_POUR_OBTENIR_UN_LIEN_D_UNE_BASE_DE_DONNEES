@@ -1,0 +1,24 @@
+
+
+
+				Comment obtenir le lien d'une image à stocker dans une base de données à partir de son lien GitHub ?
+
+Here is an answer :   
+
+If we have a link like this one : https://github.com/kamga98/A_LOT_OF_IMAGES_KEPT_IN_A_GITHUB_REPOSITORY/blob/main/CLOTHES/Tracksuit_top.png
+
+We can use this "formula" to have the link that we can use in our database that will redirect to the image : 
+
+https://raw.githubusercontent.com/kamga98/NAME_OF_THE_REPOSITORY/main/NAME_OF_THE_FOLDER_THAT_CONTAIN_OUR_IMAGES/NAME_OF_OUR_IMAGE.png // Si l'extension est "png".
+
+https://raw.githubusercontent.com/kamga98/NAME_OF_THE_REPOSITORY/main/NAME_OF_THE_FOLDER_THAT_CONTAIN_OUR_IMAGES/NAME_OF_OUR_IMAGE.jpeg // Si l'extension est "jpeg".
+
+kamga98 represents the name of the account.
+   
+ 
+For the link : https://github.com/kamga98/A_LOT_OF_IMAGES_KEPT_IN_A_GITHUB_REPOSITORY/blob/main/CLOTHES/Tracksuit_top.png
+the link to keep in the database is : https://raw.githubusercontent.com/kamga98/A_LOT_OF_IMAGES_KEPT_IN_A_GITHUB_REPOSITORY/main/CLOTHES/Tracksuit_top.png
+
+ 
+
+
